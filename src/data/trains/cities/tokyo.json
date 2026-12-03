@@ -481,6 +481,97 @@
     "invisible": "track"
   },
   {
+    "id": "tyo-05-tozai",
+    "name": "TYO 05 Tozai 1067JP/MC/MT",
+    "description": "Tokyo Metro 05 series 3 to 10 car commuter train. Used on the Tozai Line and the Chiyoda Line Kita-Ayase Branch. Manufacturer: Kinki Sharyo / Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Tokyu Car. C7",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.912,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 33.0,
+      "maxSpeedLocalStation": 33.0,
+      "capacityPerCar": 378,
+      "seatsPerCar": 42,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.0,
+      "minCars": 3,
+      "maxCars": 10,
+      "carsPerCarSet": 1,
+      "carCost": 3000000,
+      "trainWidth": 2.85,
+      "minStationLength": 60,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 56000000,
+      "trainOperationalCostPerHour": 250,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 15000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.425,
+      "minTurnRadius": 35,
+      "minStationTurnRadius": 420,
+      "maxSlopePercentage": 3.8,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11
+    },
+    "appearance": {
+      "color": "#00A7DB",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4,
+      "STANDARD_TUNNEL": 2,
+      "CUT_AND_COVER": 1,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.8,
+      "TRENCHED": 0.54,
+      "RAMP": 0.53
+    },
+    "Manufacturer": [
+      "Kinki Sharyo",
+      "Hitachi",
+      "Nippon Sharyo",
+      "Kawasaki Heavy Industries",
+      "Tokyu Car"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MC-80",
+      "1067MT-100",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 8000000,
+    "rampCost": 4000000,
+    "invisible": "track"
+  },
+  {
     "id": "tyo-16000-chiyoda",
     "name": "TYO 16000 Chiyoda 1067JP/MC/OD",
     "description": "Tokyo Metro 16000 series 10-car train. Used on the Chiyoda Line. Manufacturer: Kawasaki Heavy Industries / Hitachi. C7",

@@ -370,7 +370,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
 
-## Currently Available Trains (257)
+## Currently Available Trains (258)
 
 <details>
 <summary>National (43)</summary>
@@ -1659,7 +1659,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 </details>
 
 <details>
-<summary>Tokyo (99)</summary>
+<summary>Tokyo (100)</summary>
 
 <table style="width: auto">
   <tr>
@@ -1703,6 +1703,13 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>Hitachi</td>
     <td>110</td>
     <td>3670</td>
+  </tr>
+  <tr>
+    <td>TYO 05 Tozai 1067JP/MC/MT</td>
+    <td>Tokyo Metro 05 series 3 to 10 car commuter train. Used on the Tozai Line and the Chiyoda Line Kita-Ayase Branch. Manufacturer: Kinki Sharyo / Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Tokyu Car. C7</td>
+    <td>Kinki Sharyo / Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Tokyu Car</td>
+    <td>120</td>
+    <td>3780</td>
   </tr>
   <tr>
     <td>TYO 16000 Chiyoda 1067JP/MC/OD</td>
