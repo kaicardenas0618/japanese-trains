@@ -370,10 +370,10 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
 
-## Currently Available Trains (258)
+## Currently Available Trains (271)
 
 <details>
-<summary>National (43)</summary>
+<summary>National (52)</summary>
 
 <table style="width: auto">
   <tr>
@@ -387,7 +387,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>JP N700A Shinkansen 1435JP</td>
     <td>16-car N700A Shinkansen train for Tokaido and Sanyo high-speed services. Manufacturer: Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Kinki Sharyo.</td>
     <td>Hitachi / Nippon Sharyo / Kawasaki Heavy Industries / Kinki Sharyo</td>
-    <td>300</td>
+    <td>330</td>
     <td>1328</td>
   </tr>
   <tr>
@@ -401,14 +401,14 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>JP N700-7000 Sakura 1435JP</td>
     <td>8-car N700-7000/8000 Shinkansen train for Sanyo and Kyushu Mizuho/Sakura services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo.</td>
     <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo</td>
-    <td>300</td>
+    <td>330</td>
     <td>1088</td>
   </tr>
   <tr>
     <td>JP N700S-8000 Kamome 1435JP</td>
     <td>6-car N700S-8000 Shinkansen train for Nishi-Kyushu Kamome services. Manufacturer: Hitachi / Nippon Sharyo.</td>
     <td>Hitachi / Nippon Sharyo</td>
-    <td>300</td>
+    <td>330</td>
     <td>1040</td>
   </tr>
   <tr>
@@ -494,6 +494,69 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>Hitachi / Kawasaki Heavy Industries / Tokyu Car</td>
     <td>315</td>
     <td>1296</td>
+  </tr>
+  <tr>
+    <td>JP 0 Shinkansen 1435JP</td>
+    <td>4 to 16 car 0 Series Shinkansen train for the original Tokaido and Sanyo Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Kisha Seizo / Nippon Sharyo / Tokyu Car.</td>
+    <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Kisha Seizo / Nippon Sharyo / Tokyu Car</td>
+    <td>220</td>
+    <td>1344</td>
+  </tr>
+  <tr>
+    <td>JP 100 Shinkansen 1435JP</td>
+    <td>4 to 16 car 100 Series Shinkansen train for Tokaido and Sanyo Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo / Tokyu Car.</td>
+    <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo / Tokyu Car</td>
+    <td>220</td>
+    <td>1328</td>
+  </tr>
+  <tr>
+    <td>JP 200 Shinkansen 1435JP</td>
+    <td>8 to 16 car 200 Series Shinkansen train for Tohoku and Joetsu Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo / Tokyu Car.</td>
+    <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo / Tokyu Car</td>
+    <td>275</td>
+    <td>1232</td>
+  </tr>
+  <tr>
+    <td>JP 300 Shinkansen 1435JP</td>
+    <td>16-car 300 Series Shinkansen train for Tokaido and Sanyo Nozomi services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo.</td>
+    <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo</td>
+    <td>270</td>
+    <td>1328</td>
+  </tr>
+  <tr>
+    <td>JP E1 Max 1435JP</td>
+    <td>12-car E1 Series Max double-decker Shinkansen train for Tohoku and Joetsu Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries.</td>
+    <td>Hitachi / Kawasaki Heavy Industries</td>
+    <td>240</td>
+    <td>1236</td>
+  </tr>
+  <tr>
+    <td>JP E4 Max 1435JP</td>
+    <td>8 to 16 car E4 Series Max double-decker Shinkansen train for Tohoku and Joetsu Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries.</td>
+    <td>Hitachi / Kawasaki Heavy Industries</td>
+    <td>240</td>
+    <td>1632</td>
+  </tr>
+  <tr>
+    <td>JP 700 Shinkansen 1435JP</td>
+    <td>16-car 700 Series Shinkansen train for Tokaido and Sanyo Shinkansen services. Manufacturer: Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo.</td>
+    <td>Hitachi / Kawasaki Heavy Industries / Kinki Sharyo / Nippon Sharyo</td>
+    <td>300</td>
+    <td>1328</td>
+  </tr>
+  <tr>
+    <td>JP N700 Shinkansen 1435JP</td>
+    <td>16-car original N700 Series Shinkansen train for Tokaido and Sanyo Shinkansen services. Manufacturer: Hitachi / Nippon Sharyo / Kawasaki Heavy Industries.</td>
+    <td>Hitachi / Nippon Sharyo / Kawasaki Heavy Industries</td>
+    <td>330</td>
+    <td>1328</td>
+  </tr>
+  <tr>
+    <td>JP 400 Tsubasa 1435JP</td>
+    <td>7-car 400 Series mini Shinkansen train for Yamagata Shinkansen Tsubasa services. Manufacturer: Kawasaki Heavy Industries / Tokyu Car / Hitachi.</td>
+    <td>Kawasaki Heavy Industries / Tokyu Car / Hitachi</td>
+    <td>240</td>
+    <td>399</td>
   </tr>
   <tr>
     <td>JP 923 Doctor Yellow 1435JP</td>
@@ -1353,7 +1416,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>Meitetsu 9500/9100 series modern commuter EMU for Nagoya-area services. Manufacturer: Nippon Sharyo. C5</td>
     <td>Nippon Sharyo</td>
     <td>130</td>
-    <td>1028</td>
+    <td>2056</td>
   </tr>
   <tr>
     <td>JRC 315 EMU 1067JP</td>
@@ -1659,7 +1722,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 </details>
 
 <details>
-<summary>Tokyo (100)</summary>
+<summary>Tokyo (104)</summary>
 
 <table style="width: auto">
   <tr>
@@ -2006,6 +2069,13 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>840</td>
   </tr>
   <tr>
+    <td>JRE 255 Limited Express 1067JP</td>
+    <td>JR East 255 series 9-car limited express train. Used on Shiosai, Sazanami and Wakashio Boso and Joban express services. Manufacturer: Kinki Sharyo / Tokyu Car.</td>
+    <td>Kinki Sharyo / Tokyu Car</td>
+    <td>130</td>
+    <td>540</td>
+  </tr>
+  <tr>
     <td>JRE E259 Narita Express 1067JP</td>
     <td>JR East E259 series 6/12-car airport limited express train. Used on Narita Express services. Manufacturer: Kinki Sharyo / Tokyu Car.</td>
     <td>Kinki Sharyo / Tokyu Car</td>
@@ -2326,6 +2396,27 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>Tokyu Car / J-TREC / JR East</td>
     <td>120</td>
     <td>3820</td>
+  </tr>
+  <tr>
+    <td>KTR KiHa2300 DMU 1067JP</td>
+    <td>Kanto Railway KiHa 2300 series 2 to 4 car diesel railcar for the Joso Line. Manufacturer: Niigata Tekko. C5</td>
+    <td>Niigata Tekko</td>
+    <td>90</td>
+    <td>1124</td>
+  </tr>
+  <tr>
+    <td>KTR KiHa350 DMU 1067JP</td>
+    <td>Kanto Railway KiHa 350 series 2 to 4 car single-cab diesel railcar for the Joso Line, rebuilt from JNR KiHa 35. Manufacturer: JNR. C5</td>
+    <td>JNR</td>
+    <td>90</td>
+    <td>1128</td>
+  </tr>
+  <tr>
+    <td>KTR KiHa300 DMU 1067JP</td>
+    <td>Kanto Railway KiHa 300 series 1 to 4 car diesel railcar for the Joso Line, rebuilt from JNR KiHa 30 and 35. Manufacturer: JNR. C5</td>
+    <td>JNR</td>
+    <td>90</td>
+    <td>1128</td>
   </tr>
   <tr>
     <td>TYO Sotetsu 10000 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ</td>
