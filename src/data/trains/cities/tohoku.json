@@ -622,5 +622,303 @@
     "portalCost": 10000000,
     "rampCost": 5000000,
     "invisible": "track"
+  },
+  {
+    "id": "sen-3000-namboku",
+    "name": "SEN 3000 Namboku 1067SD",
+    "description": "Sendai Subway 3000 series 4-car commuter train. Used on the Namboku Line. Manufacturer: Hitachi. C7",
+    "stats": {
+      "maxAcceleration": 0.972,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.972,
+        "a1": 0.971,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 20.83,
+      "maxSpeedLocalStation": 20.83,
+      "capacityPerCar": 399,
+      "seatsPerCar": 45,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.88,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3000000,
+      "trainWidth": 2.886,
+      "minStationLength": 84,
+      "maxStationLength": 94,
+      "baseTrackCost": 32000,
+      "baseStationCost": 56000000,
+      "trainOperationalCostPerHour": 250,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 15000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.425,
+      "minTurnRadius": 35,
+      "minStationTurnRadius": 420,
+      "maxSlopePercentage": 3.8,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11
+    },
+    "appearance": {
+      "color": "#00A152",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4,
+      "STANDARD_TUNNEL": 2,
+      "CUT_AND_COVER": 1,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.8,
+      "TRENCHED": 0.54,
+      "RAMP": 0.53
+    },
+    "Manufacturer": [
+      "Hitachi"
+    ],
+    "compatibleTrackTypes": [
+      "1067SD-75"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 8000000,
+    "rampCost": 4000000,
+    "invisible": "track"
+  },
+  {
+    "id": "sen-2000-tozai",
+    "name": "SEN 2000 Tozai",
+    "description": "Sendai Subway 2000 series 4-car linear metro train. Used on the Tozai Line. Manufacturer: Kinki Sharyo. C7",
+    "stats": {
+      "maxAcceleration": 0.972,
+      "maxDeceleration": 1.11,
+      "accelerationCurve": {
+        "a0": 0.972,
+        "a1": 0.971,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 19.0,
+      "maxSpeedLocalStation": 19.0,
+      "capacityPerCar": 274,
+      "seatsPerCar": 32,
+      "doorsPerCarPerSide": 3,
+      "carLength": 16.63,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 2400000,
+      "trainWidth": 2.494,
+      "minStationLength": 67,
+      "maxStationLength": 77,
+      "baseTrackCost": 30000,
+      "baseStationCost": 47000000,
+      "trainOperationalCostPerHour": 220,
+      "carOperationalCostPerHour": 23,
+      "scissorsCrossoverCost": 13500000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.35,
+      "minTurnRadius": 45,
+      "minStationTurnRadius": 380,
+      "maxSlopePercentage": 5.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 34,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11
+    },
+    "appearance": {
+      "color": "#E8590C",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.8,
+      "STANDARD_TUNNEL": 1.9,
+      "CUT_AND_COVER": 0.95,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.75,
+      "TRENCHED": 0.53,
+      "RAMP": 0.5
+    },
+    "Manufacturer": [
+      "Kinki Sharyo"
+    ],
+    "compatibleTrackTypes": [],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 7000000,
+    "rampCost": 3500000
+  },
+  {
+    "id": "sen-1000-namboku",
+    "name": "SEN 1000 Namboku 1067SD",
+    "description": "Sendai Subway 1000 series 4-car commuter train. Used on the Namboku Line. Manufacturer: Kawasaki Heavy Industries. C7",
+    "stats": {
+      "maxAcceleration": 0.972,
+      "maxDeceleration": 1.03,
+      "accelerationCurve": {
+        "a0": 0.972,
+        "a1": 0.967,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 20.83,
+      "maxSpeedLocalStation": 20.83,
+      "capacityPerCar": 395,
+      "seatsPerCar": 54,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20.88,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3000000,
+      "trainWidth": 2.89,
+      "minStationLength": 84,
+      "maxStationLength": 94,
+      "baseTrackCost": 32000,
+      "baseStationCost": 56000000,
+      "trainOperationalCostPerHour": 250,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 15000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.425,
+      "minTurnRadius": 35,
+      "minStationTurnRadius": 420,
+      "maxSlopePercentage": 3.8,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11
+    },
+    "appearance": {
+      "color": "#00A152",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4,
+      "STANDARD_TUNNEL": 2,
+      "CUT_AND_COVER": 1,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.8,
+      "TRENCHED": 0.54,
+      "RAMP": 0.53
+    },
+    "Manufacturer": [
+      "Kawasaki Heavy Industries"
+    ],
+    "compatibleTrackTypes": [
+      "1067SD-75"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 8000000,
+    "rampCost": 4000000,
+    "invisible": "track"
+  },
+  {
+    "id": "1067SD-75",
+    "name": "1067SD-75",
+    "description": "1067mm 75kph track for Sendai Subway Namboku Line use.",
+    "stats": {
+      "maxAcceleration": 9,
+      "maxDeceleration": 9,
+      "maxSpeed": 20.83,
+      "maxSpeedLocalStation": 20.83,
+      "capacityPerCar": 0,
+      "seatsPerCar": 0,
+      "doorsPerCarPerSide": 999,
+      "carLength": 20,
+      "minCars": 2,
+      "maxCars": 20,
+      "carsPerCarSet": 1,
+      "carCost": 3200000,
+      "trainWidth": 2.89,
+      "minStationLength": 50,
+      "maxStationLength": 410,
+      "baseTrackCost": 32000,
+      "baseStationCost": 56000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 15000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.425,
+      "minTurnRadius": 35,
+      "minStationTurnRadius": 420,
+      "maxSlopePercentage": 3.8,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 0,
+      "turnaroundTimeSeconds": 0,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11
+    },
+    "appearance": {
+      "color": "#00A73C",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4,
+      "STANDARD_TUNNEL": 2,
+      "CUT_AND_COVER": 1,
+      "AT_GRADE": 0.3,
+      "ELEVATED": 0.8,
+      "TRENCHED": 0.54,
+      "RAMP": 0.53
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 350000,
+    "gradeCrossingMaintenancePerYear": 9000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 8000000,
+    "rampCost": 4000000,
+    "invisible": "train"
   }
 ]

@@ -4,10 +4,9 @@
  */
 
 import { trains } from './data/trains';
-import { initSearchDropdowns } from './searchDropdowns';
 
 const MOD_ID = 'japanese-trains';
-const MOD_VERSION = 'v5.7.0';
+const MOD_VERSION = 'v5.7.1';
 const TAG = '[Japanese Trains]';
 
 // Strict Snap: a toolbar button toggles a multiplier on the track and waypoint snapping radius, and holding a key
@@ -157,12 +156,6 @@ if (!api) {
         initStrictSnap();
       } catch (err) {
         console.error(`${TAG} Strict Snap failed to start:`, err);
-      }
-
-      try {
-        initSearchDropdowns();
-      } catch (err) {
-        console.error(`${TAG} Search Dropdowns failed to start:`, err);
       }
 
       api.ui.showNotification(

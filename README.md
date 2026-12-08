@@ -10,7 +10,7 @@ Initial builds should be done with a track option where applicable. Compatible t
 1067JP/1435TK tracks are dual gauge tracks that both 1067JP and 1435TK trains can run on, for building shared yards and corridors such as the Narita Airport and Hokuso route.
 
 <details>
-<summary>Track list (64)</summary>
+<summary>Track list (65)</summary>
 
 <table style="width: auto">
   <tr>
@@ -152,6 +152,11 @@ Initial builds should be done with a track option where applicable. Compatible t
     <td>1067NT-110</td>
     <td>Nishitetsu Tenjin-Omuta Line</td>
     <td>110</td>
+  </tr>
+  <tr>
+    <td>1067SD-75</td>
+    <td>Sendai Subway Namboku Line</td>
+    <td>75</td>
   </tr>
   <tr>
     <td>1067OD-110</td>
@@ -365,12 +370,11 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - Snapping: a toolbar button toggles 10x snapping strength, or hold Alt to apply it while held (10 px to 100 px)
 - Waiting: waiting between trains is no longer weighted above riding time for passenger route choice (wait multiplier 1.37 to 1)
 - Departure shift: leaving later than requested no longer counts against a route for passenger route choice (departure shift multiplier 0.4 to 0)
-- Dropdown search: long dropdowns get a search box, and the train type panel of a route with stations can be searched
 - In-station transfers: stations within 1000 m of each other count as one complex (game default 300 m), and walking passages between them have no level change time (20 s to 0)
 - Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
 
-## Currently Available Trains (271)
+## Currently Available Trains (274)
 
 <details>
 <summary>National (52)</summary>
@@ -1658,7 +1662,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 </details>
 
 <details>
-<summary>Tohoku (7)</summary>
+<summary>Tohoku (10)</summary>
 
 <table style="width: auto">
   <tr>
@@ -1716,6 +1720,27 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>J-TREC</td>
     <td>120</td>
     <td>1164</td>
+  </tr>
+  <tr>
+    <td>SEN 3000 Namboku 1067SD</td>
+    <td>Sendai Subway 3000 series 4-car commuter train. Used on the Namboku Line. Manufacturer: Hitachi. C7</td>
+    <td>Hitachi</td>
+    <td>75</td>
+    <td>1596</td>
+  </tr>
+  <tr>
+    <td>SEN 2000 Tozai</td>
+    <td>Sendai Subway 2000 series 4-car linear metro train. Used on the Tozai Line. Manufacturer: Kinki Sharyo. C7</td>
+    <td>Kinki Sharyo</td>
+    <td>70</td>
+    <td>1096</td>
+  </tr>
+  <tr>
+    <td>SEN 1000 Namboku 1067SD</td>
+    <td>Sendai Subway 1000 series 4-car commuter train. Used on the Namboku Line. Manufacturer: Kawasaki Heavy Industries. C7</td>
+    <td>Kawasaki Heavy Industries</td>
+    <td>75</td>
+    <td>1580</td>
   </tr>
 </table>
 
