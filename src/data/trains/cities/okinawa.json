@@ -43,7 +43,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009FE8",

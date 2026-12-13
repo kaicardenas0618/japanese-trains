@@ -43,7 +43,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F5A400",
@@ -118,7 +123,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -196,7 +206,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -269,7 +284,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F62E36",
@@ -343,7 +363,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5B5AC",
@@ -438,7 +463,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7DB",
@@ -524,7 +554,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7DB",
@@ -615,7 +650,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009944",
@@ -703,7 +743,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C1A470",
@@ -799,7 +844,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8F76D6",
@@ -894,7 +944,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00ADA9",
@@ -990,7 +1045,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E85298",
@@ -1073,7 +1133,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -1168,7 +1233,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -1264,7 +1334,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -1360,7 +1435,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#6CBB5A",
@@ -1439,7 +1519,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B6007A",
@@ -1515,7 +1600,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0070C0",
@@ -1594,7 +1684,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0070C0",
@@ -1665,7 +1760,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#093F86",
@@ -1739,7 +1839,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA5E",
@@ -1811,7 +1916,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A15A",
@@ -1885,7 +1995,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#43B02A",
@@ -1964,7 +2079,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8B1E2D",
@@ -2036,7 +2156,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EE86A7",
@@ -2111,7 +2236,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A3E0",
@@ -2186,7 +2316,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A3E0",
@@ -2262,7 +2397,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7DB",
@@ -2337,7 +2477,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -2412,7 +2557,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -2487,7 +2637,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7E1",
@@ -2562,7 +2717,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A7E1",
@@ -2637,7 +2797,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8DC21F",
@@ -2712,7 +2877,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -2797,7 +2967,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -2882,7 +3057,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -2969,7 +3149,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C9252F",
@@ -3055,7 +3240,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -3141,7 +3331,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -3229,7 +3424,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0E9",
@@ -3317,7 +3517,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A040",
@@ -3404,7 +3609,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3490,7 +3700,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3576,7 +3791,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#9ACD32",
@@ -3662,7 +3882,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FFD400",
@@ -3749,7 +3974,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -3835,7 +4065,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F3D03E",
@@ -3922,7 +4157,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F3D03E",
@@ -4009,7 +4249,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -4098,10 +4343,105 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#2AA6DE",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.4,
+      "STANDARD_TUNNEL": 2.25,
+      "CUT_AND_COVER": 1.15,
+      "AT_GRADE": 0.4,
+      "ELEVATED": 0.95,
+      "TRENCHED": 0.66,
+      "RAMP": 0.65
+    },
+    "Manufacturer": [
+      "J-TREC"
+    ],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "jre-e131-500-sagami",
+    "name": "JRE E131-500 Sagami 1067JP",
+    "description": "JR East E131-500 series 4-car commuter EMU for the Sagami Line, introduced in 2021. Manufacturer: J-TREC. C6",
+    "stats": {
+      "maxAcceleration": 0.694,
+      "maxDeceleration": 1.0,
+      "accelerationCurve": {
+        "a0": 0.694,
+        "a1": 0.691,
+        "v1": 11.62,
+        "v2": 20.88,
+        "exponent": 2.0
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 332,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 19.54,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3200000,
+      "trainWidth": 2.95,
+      "minStationLength": 79,
+      "maxStationLength": 89,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 380,
+      "carOperationalCostPerHour": 26,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 60,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#0099B0",
       "catenary": true
     },
     "elevationMultipliers": {
@@ -4183,7 +4523,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F15A24",
@@ -4270,7 +4615,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B50000",
@@ -4357,7 +4707,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B50000",
@@ -4443,7 +4798,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B50000",
@@ -4529,7 +4889,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B83A6B",
@@ -4609,7 +4974,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4702,7 +5072,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4795,7 +5170,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4888,7 +5268,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -4981,7 +5366,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EF852B",
@@ -5074,7 +5464,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FBD7B0",
@@ -5148,7 +5543,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FBD7B0",
@@ -5222,7 +5622,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -5297,7 +5702,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -5372,7 +5782,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5651D",
@@ -5447,7 +5862,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B5B5AC",
@@ -5532,7 +5952,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009BBF",
@@ -5608,7 +6033,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00BB85",
@@ -5685,7 +6115,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C1A470",
@@ -5771,7 +6206,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8F76D6",
@@ -5857,7 +6297,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AC9B",
@@ -5942,7 +6387,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0079C2",
@@ -6027,7 +6477,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF0000",
@@ -6112,7 +6567,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF0000",
@@ -6197,7 +6657,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#FF6600",
@@ -6278,7 +6743,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0583C8",
@@ -6355,7 +6825,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA8D",
@@ -6441,7 +6916,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00AA8D",
@@ -6527,7 +7007,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#000080",
@@ -6620,7 +7105,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -6703,7 +7193,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -6787,7 +7282,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F58220",
@@ -6871,7 +7371,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -6956,7 +7461,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F58220",
@@ -7042,7 +7552,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C0C0C0",
@@ -7128,7 +7643,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -7214,7 +7734,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F8B62D",
@@ -7310,7 +7835,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 32,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#8DC63F",
@@ -7407,7 +7937,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0075C2",
@@ -7460,6 +7995,876 @@
     "invisible": "track"
   },
   {
+    "id": "tyo-seibu-101-commuter",
+    "name": "TYO Seibu 101 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 101 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.639,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.639,
+        "a1": 0.636,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20,
+      "minCars": 2,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 40,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-2000-commuter",
+    "name": "TYO Seibu 2000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 2000 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 331,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 2,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8765,
+      "minStationLength": 40,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-3000-commuter",
+    "name": "TYO Seibu 3000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 3000 series commuter EMU (retired in 2014). Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 3,
+      "carLength": 20,
+      "minCars": 6,
+      "maxCars": 8,
+      "carsPerCarSet": 2,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 120,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-4000-commuter",
+    "name": "TYO Seibu 4000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 4000 series commuter EMU, run as 4 or 8-car formations. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.639,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.639,
+        "a1": 0.636,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 2,
+      "carLength": 20,
+      "minCars": 4,
+      "maxCars": 8,
+      "carsPerCarSet": 4,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 80,
+      "maxStationLength": 170,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-6000-commuter",
+    "name": "TYO Seibu 6000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 6000 series commuter EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 10,
+      "maxCars": 10,
+      "carsPerCarSet": 10,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 200,
+      "maxStationLength": 210,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-7000-commuter",
+    "name": "TYO Seibu 7000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 7000 series commuter EMU, ex-Tokyu 9000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 5,
+      "maxCars": 5,
+      "carsPerCarSet": 5,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 100,
+      "maxStationLength": 110,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-8000-commuter",
+    "name": "TYO Seibu 8000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 8000 series commuter EMU, ex-Odakyu 8000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.917,
+      "maxDeceleration": 1.11,
+      "accelerationCurve": {
+        "a0": 0.917,
+        "a1": 0.916,
+        "v1": 11.21,
+        "v2": 16.9,
+        "exponent": 1.78
+      },
+      "maxSpeed": 30.55,
+      "maxSpeedLocalStation": 30.55,
+      "capacityPerCar": 333,
+      "seatsPerCar": 51,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 6,
+      "maxCars": 6,
+      "carsPerCarSet": 6,
+      "carCost": 3100000,
+      "trainWidth": 2.9,
+      "minStationLength": 120,
+      "maxStationLength": 130,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-9000-commuter",
+    "name": "TYO Seibu 9000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ",
+    "description": "Seibu 9000 series 4-car commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6",
+    "stats": {
+      "maxAcceleration": 0.722,
+      "maxDeceleration": 0.97,
+      "accelerationCurve": {
+        "a0": 0.722,
+        "a1": 0.718,
+        "v1": 11.07,
+        "v2": 17.63,
+        "exponent": 2.0
+      },
+      "maxSpeed": 29.0,
+      "maxSpeedLocalStation": 29.0,
+      "capacityPerCar": 322,
+      "seatsPerCar": 48,
+      "doorsPerCarPerSide": 4,
+      "carLength": 20,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 3100000,
+      "trainWidth": 2.8,
+      "minStationLength": 80,
+      "maxStationLength": 90,
+      "baseTrackCost": 32000,
+      "baseStationCost": 85000000,
+      "trainOperationalCostPerHour": 360,
+      "carOperationalCostPerHour": 25,
+      "scissorsCrossoverCost": 16000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.2,
+      "minTurnRadius": 70,
+      "minStationTurnRadius": 700,
+      "maxSlopePercentage": 3.5,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 30,
+      "turnaroundTimeSeconds": 60,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 32,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC63F",
+      "catenary": true
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 4.0,
+      "STANDARD_TUNNEL": 2.0,
+      "CUT_AND_COVER": 1.0,
+      "AT_GRADE": 0.35,
+      "ELEVATED": 0.85,
+      "TRENCHED": 0.58,
+      "RAMP": 0.57
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [
+      "1067JP-95",
+      "1067JP-100",
+      "1067JP-110",
+      "1067JP-120",
+      "1067JP-130",
+      "1067MF-80",
+      "1067MZ-80",
+      "1067SB-105",
+      "1067TQ-80",
+      "1067TQ-110",
+      "1067ST-100",
+      "1067MB-80",
+      "1067MI-75",
+      "1067TB-100",
+      "1067TB-120",
+      "1067JP/1435TK-60",
+      "1067JP/1435TK-120",
+      "1067JP/1435TK-160",
+      "1067MH-80"
+    ],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 300000,
+    "gradeCrossingMaintenancePerYear": 8000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 10000000,
+    "rampCost": 5000000,
+    "invisible": "track"
+  },
+  {
+    "id": "tyo-seibu-8500-yamaguchi",
+    "name": "TYO Seibu 8500 Yamaguchi",
+    "description": "Seibu 8500 series 4-car rubber-tyred automated guideway transit train for the Yamaguchi Line. C4",
+    "stats": {
+      "maxAcceleration": 1.111,
+      "maxDeceleration": 1.2,
+      "accelerationCurve": {
+        "a0": 1.111,
+        "a1": 1.111,
+        "v1": 8.33,
+        "v2": 15.28,
+        "exponent": 2.0
+      },
+      "maxSpeed": 13.88,
+      "maxSpeedLocalStation": 13.88,
+      "capacityPerCar": 81,
+      "seatsPerCar": 28,
+      "doorsPerCarPerSide": 2,
+      "carLength": 8.0,
+      "minCars": 4,
+      "maxCars": 4,
+      "carsPerCarSet": 4,
+      "carCost": 1800000,
+      "trainWidth": 2.4,
+      "minStationLength": 32,
+      "maxStationLength": 42,
+      "baseTrackCost": 22000,
+      "baseStationCost": 30000000,
+      "trainOperationalCostPerHour": 130,
+      "carOperationalCostPerHour": 14,
+      "scissorsCrossoverCost": 9000000,
+      "trackClearance": 1,
+      "maxLateralAcceleration": 1.275,
+      "minTurnRadius": 25,
+      "minStationTurnRadius": 120,
+      "maxSlopePercentage": 6,
+      "parallelTrackSpacing": 1.965,
+      "stopTimeSeconds": 20,
+      "turnaroundTimeSeconds": 70,
+      "trackMaintenanceCostPerMeter": 0,
+      "stationMaintenanceCostPerYear": 0,
+      "tphLimit": 36,
+      "crossoverSpeed": 12.5,
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
+    },
+    "appearance": {
+      "color": "#8DC21F",
+      "catenary": false
+    },
+    "elevationMultipliers": {
+      "DEEP_BORE": 3.6,
+      "STANDARD_TUNNEL": 1.8,
+      "CUT_AND_COVER": 0.9,
+      "AT_GRADE": 0.28,
+      "ELEVATED": 0.7,
+      "TRENCHED": 0.5,
+      "RAMP": 0.47
+    },
+    "Manufacturer": [],
+    "compatibleTrackTypes": [],
+    "allowGradeCrossing": true,
+    "gradeCrossingBaseCost": 450000,
+    "gradeCrossingMaintenancePerYear": 10000,
+    "gradeCrossingTphLimit": {
+      "highway": 999,
+      "major": 999,
+      "medium": 999,
+      "minor": 999
+    },
+    "portalCost": 6000000,
+    "rampCost": 3000000
+  },
+  {
     "id": "tyo-tobu-n100-spacia-x",
     "name": "TYO Tobu N100 Spacia X 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ",
     "description": "Tobu N100 series Spacia X limited express train. Can also run on Fukutoshin, Mita, Namboku, Sotetsu, Tokyu and Yurakucho track. Manufacturer: Hitachi.",
@@ -7503,7 +8908,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D6CBB5",
@@ -7598,7 +9008,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D4A017",
@@ -7694,7 +9109,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 20,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1B3A6B",
@@ -7789,7 +9209,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#0068B7",
@@ -7884,7 +9309,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 56,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#3E7CB1",
@@ -7979,7 +9409,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E8590C",
@@ -8074,7 +9509,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F08C3A",
@@ -8169,7 +9609,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#6C7A89",
@@ -8266,7 +9711,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 48,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#A0A0A0",
@@ -8362,7 +9812,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -8459,7 +9914,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00A0DE",
@@ -8554,7 +10014,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E60012",
@@ -8649,7 +10114,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1BA3D6",
@@ -8744,7 +10214,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -8822,7 +10297,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -8893,7 +10373,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#000084",
@@ -8967,7 +10452,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D71920",
@@ -9052,7 +10542,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DA70D6",
@@ -9147,7 +10642,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D71920",
@@ -9224,7 +10724,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -9297,7 +10802,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -9370,7 +10880,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#EC6E65",
@@ -9450,7 +10965,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#20B2AA",
@@ -9545,7 +11065,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DA70D6",
@@ -9642,7 +11167,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -9737,7 +11267,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -9832,7 +11367,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F18C43",
@@ -9927,7 +11467,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -10023,7 +11568,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -10118,7 +11668,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#009CD2",
@@ -10214,7 +11769,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",
@@ -10293,7 +11853,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#D7006A",
@@ -10373,7 +11938,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#B71C1C",
@@ -10453,7 +12023,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#E53935",
@@ -10533,7 +12108,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F57C00",
@@ -10612,7 +12192,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 60,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#2E7DD1",
@@ -10691,7 +12276,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD0077",
@@ -10760,7 +12350,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 36,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD0077",
@@ -10836,7 +12431,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -10925,7 +12525,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -11024,7 +12629,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -11109,7 +12719,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -11194,7 +12809,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 24,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -11269,7 +12889,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -11365,7 +12990,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -11461,7 +13091,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -11556,7 +13191,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -11651,7 +13291,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 12.5,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#1F3A75",
@@ -11746,7 +13391,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#00843D",

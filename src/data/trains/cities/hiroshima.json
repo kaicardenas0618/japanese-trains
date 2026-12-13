@@ -43,7 +43,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 40,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#43B02A",
@@ -125,7 +130,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#F58220",
@@ -205,7 +215,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 34,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#7B6469",
@@ -285,7 +300,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 40,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#43B02A",
@@ -367,7 +387,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 40,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#43B02A",
@@ -442,7 +467,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 40,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD2222",
@@ -512,7 +542,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 40,
       "crossoverSpeed": 4.2,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#DD2222",
@@ -589,7 +624,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 45,
       "crossoverSpeed": 5.6,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#005EB8",
@@ -665,7 +705,12 @@
       "stationMaintenanceCostPerYear": 0,
       "tphLimit": 30,
       "crossoverSpeed": 6.7,
-      "yardSpeedLimit": 11.11
+      "yardSpeedLimit": 11.11,
+      "slopeSpeedFactors": {
+        "gentle": 1,
+        "moderate": 1,
+        "steep": 1
+      }
     },
     "appearance": {
       "color": "#C8102E",

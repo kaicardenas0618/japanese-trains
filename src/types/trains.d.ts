@@ -107,6 +107,8 @@ export interface TrainTypeStats {
   minStationTurnRadius: number;
   /** Maximum slope/grade percentage. */
   maxSlopePercentage: number;
+  /** Game 1.8.6+: speed shares (0 to 1] applied on gentle, moderate and steep grades; 1 removes the step. Ignored by earlier versions. */
+  slopeSpeedFactors?: { gentle: number; moderate: number; steep: number };
   /** Spacing between parallel tracks (meters). */
   parallelTrackSpacing: number;
   /** Station dwell/stop time (seconds). */

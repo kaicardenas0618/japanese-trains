@@ -373,8 +373,9 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - In-station transfers: stations within 1000 m of each other count as one complex (game default 300 m), and walking passages between them have no level change time (20 s to 0)
 - Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
+- Steep slopes: steep grades no longer slow trains below their top speed (game 1.8.6 and later; ignored by earlier versions)
 
-## Currently Available Trains (274)
+## Currently Available Trains (284)
 
 <details>
 <summary>National (52)</summary>
@@ -1747,7 +1748,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 </details>
 
 <details>
-<summary>Tokyo (104)</summary>
+<summary>Tokyo (114)</summary>
 
 <table style="width: auto">
   <tr>
@@ -2080,6 +2081,13 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>804</td>
   </tr>
   <tr>
+    <td>JRE E131-500 Sagami 1067JP</td>
+    <td>JR East E131-500 series 4-car commuter EMU for the Sagami Line, introduced in 2021. Manufacturer: J-TREC. C6</td>
+    <td>J-TREC</td>
+    <td>110</td>
+    <td>1328</td>
+  </tr>
+  <tr>
     <td>JRE E531 Commuter 1067JP</td>
     <td>JR East E531 series commuter train. Used on the Joban Rapid line. Manufacturer: J-TREC / Tokyu Car / Kawasaki Heavy Industries. C5</td>
     <td>J-TREC / Tokyu Car / Kawasaki Heavy Industries</td>
@@ -2183,6 +2191,69 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td>Tokyu Car</td>
     <td>120</td>
     <td>3270</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 101 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 101 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>104</td>
+    <td>2576</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 2000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 2000 series commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>104</td>
+    <td>2648</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 3000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 3000 series commuter EMU (retired in 2014). Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>104</td>
+    <td>2576</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 4000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 4000 series commuter EMU, run as 4 or 8-car formations. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>104</td>
+    <td>2576</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 6000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 6000 series commuter EMU. Used on the Ikebukuro Line, with through-service to the Yurakucho and Fukutoshin lines and onward to Tokyu Toyoko services. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>110</td>
+    <td>3220</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 7000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 7000 series commuter EMU, ex-Tokyu 9000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>110</td>
+    <td>1610</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 8000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 8000 series commuter EMU, ex-Odakyu 8000 series. Used on the Kokubunji and Chichibu lines. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>110</td>
+    <td>1998</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 9000 Commuter 1067JP/MB/MH/MI/MF/MZ/SB/ST/TB/TQ</td>
+    <td>Seibu 9000 series 4-car commuter EMU. Can also run on Hanzomon, Hibiya, Mita, Namboku, Sotetsu and Tobu track. C6</td>
+    <td></td>
+    <td>104</td>
+    <td>1288</td>
+  </tr>
+  <tr>
+    <td>TYO Seibu 8500 Yamaguchi</td>
+    <td>Seibu 8500 series 4-car rubber-tyred automated guideway transit train for the Yamaguchi Line. C4</td>
+    <td></td>
+    <td>50</td>
+    <td>324</td>
   </tr>
   <tr>
     <td>TYO Tobu N100 Spacia X 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ</td>
