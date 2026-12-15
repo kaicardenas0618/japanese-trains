@@ -6,7 +6,7 @@
 import { trains } from './data/trains';
 
 const MOD_ID = 'japanese-trains';
-const MOD_VERSION = 'v5.7.3';
+const MOD_VERSION = 'v5.7.4';
 const TAG = '[Japanese Trains]';
 
 // Strict Snap: a toolbar button toggles a multiplier on the track and waypoint snapping radius, and holding a key
@@ -109,7 +109,7 @@ if (!api) {
 
     // Global game rules: late trains may cut dwell to half, stations allowed on grades up to 2.5%,
     // station route bullet rows effectively never hidden, platform width no longer changes dwell time,
-    // pedestrians walk at 1.7 m/s, steep slopes do not slow trains.
+    // pedestrians walk at 1.7 m/s, steep slopes do not slow trains, terminal holds capped at 90 s.
     if (typeof api.modifyConstants === 'function') {
       api.modifyConstants({
         DWELL: { DELAY_RECOVERY_MIN_FRACTION: 0.5, PLATFORM_WIDTH_EXPONENT: 0 },
@@ -118,6 +118,8 @@ if (!api) {
         WALKING_SPEED_ACCURATE_PATH: 1.7,
         MARKER_ROUTE_BULLETS: { MAX_ROW_WIDTH_PX: 9999 },
         // Game 1.8.6+: steep grades no longer cap train speed (ignored by earlier versions).
+        // Terminal headway-regulation holds capped at 90 s (game default 600 s).
+        TERMINAL_HOLD_MAX_SECONDS: 90,
         SLOPE_SPEED_LIMITS: { GENTLE_FACTOR: 1, MODERATE_FACTOR: 1, STEEP_FACTOR: 1 },
       });
       console.log(`${TAG} Game rules applied.`);

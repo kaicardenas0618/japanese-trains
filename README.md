@@ -374,6 +374,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - Platform width: platform width no longer affects dwell time (exponent 0.4 to 0)
 - Walking speed: pedestrians walk at 1.7 m/s (game default 1.5 m/s)
 - Steep slopes: steep grades no longer slow trains below their top speed (game 1.8.6 and later; ignored by earlier versions)
+- Terminal hold limit: trains held at a terminus for headway regulation wait at most 90 s on top of their stop and turnaround time (game default 600 s)
 
 ## Currently Available Trains (284)
 
