@@ -52,7 +52,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": false
+      "catenary": false,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 3.8,
@@ -69,6 +70,7 @@
     "compatibleTrackTypes": [
       "jrh-kiha150-dmu",
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -143,7 +145,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": false
+      "catenary": false,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 3.8,
@@ -160,6 +163,7 @@
     "compatibleTrackTypes": [
       "jrh-h100-demu",
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -234,7 +238,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -251,6 +256,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -325,7 +331,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -341,6 +348,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -415,7 +423,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -431,6 +440,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -505,7 +515,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -522,6 +533,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",

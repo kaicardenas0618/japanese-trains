@@ -52,7 +52,9 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 3.5
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -143,7 +145,9 @@
     },
     "appearance": {
       "color": "#B50000",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 3.5
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -232,7 +236,9 @@
     },
     "appearance": {
       "color": "#2F6FED",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 3.5
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -323,7 +329,9 @@
     },
     "appearance": {
       "color": "#B50000",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 3.5
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -412,7 +420,8 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -503,7 +512,8 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -594,7 +604,8 @@
     },
     "appearance": {
       "color": "#D6CBB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -682,7 +693,8 @@
     },
     "appearance": {
       "color": "#43B02A",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -771,7 +783,8 @@
     },
     "appearance": {
       "color": "#1B7F5E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -860,7 +873,8 @@
     },
     "appearance": {
       "color": "#5A2D82",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -949,7 +963,8 @@
     },
     "appearance": {
       "color": "#C8102E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -1040,7 +1055,8 @@
     },
     "appearance": {
       "color": "#2F6FED",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1130,7 +1146,8 @@
     },
     "appearance": {
       "color": "#2F6FED",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1220,7 +1237,8 @@
     },
     "appearance": {
       "color": "#6CACE4",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 6.0,
@@ -1310,7 +1328,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1401,7 +1420,8 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1491,7 +1511,8 @@
     },
     "appearance": {
       "color": "#2F6DB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1584,7 +1605,8 @@
     },
     "appearance": {
       "color": "#2F6DB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1676,7 +1698,8 @@
     },
     "appearance": {
       "color": "#2E8B57",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1768,7 +1791,8 @@
     },
     "appearance": {
       "color": "#2F6DB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1859,7 +1883,9 @@
     },
     "appearance": {
       "color": "#2E8B57",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 4.485
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -1948,7 +1974,9 @@
     },
     "appearance": {
       "color": "#2E8B57",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 4.485
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -2037,7 +2065,8 @@
     },
     "appearance": {
       "color": "#2F6DB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -2128,7 +2157,9 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway",
+      "carHeight": 3.5
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -2218,7 +2249,8 @@
     },
     "appearance": {
       "color": "#1E3A91",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -2310,7 +2342,8 @@
     },
     "appearance": {
       "color": "#F2C300",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 5.4,
@@ -2875,7 +2908,8 @@
     },
     "appearance": {
       "color": "#003DA5",
-      "catenary": false
+      "catenary": false,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 7.2,
@@ -2957,7 +2991,8 @@
     },
     "appearance": {
       "color": "#D6CBB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -2974,6 +3009,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3048,7 +3084,8 @@
     },
     "appearance": {
       "color": "#6CACE4",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -3064,6 +3101,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3138,7 +3176,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3155,6 +3194,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3229,7 +3269,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3245,6 +3286,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3319,7 +3361,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3336,6 +3379,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3410,7 +3454,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3427,6 +3472,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3501,7 +3547,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3518,6 +3565,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3592,7 +3640,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3608,6 +3657,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3635,6 +3685,7 @@
     "description": "KiHa 261 series diesel limited express train for Hokkaido intercity services. Manufacturer: Fuji Heavy Industries / Niigata Transys.",
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3692,7 +3743,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": false
+      "catenary": false,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3773,7 +3825,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -3789,6 +3842,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3863,7 +3917,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -3882,6 +3937,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3909,6 +3965,7 @@
     "description": "JNR KiHa 40 series rural diesel railcar. Ubiquitous countryside stock, modeled for 1-6 car local formations. Manufacturer: JNR / Niigata Tekko / Fuji Heavy Industries. C5",
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -3966,7 +4023,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": false
+      "catenary": false,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 3.8,
@@ -4048,7 +4106,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4067,6 +4126,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4141,7 +4201,8 @@
     },
     "appearance": {
       "color": "#00A3E0",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4161,6 +4222,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4235,7 +4297,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4254,6 +4317,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4328,7 +4392,8 @@
     },
     "appearance": {
       "color": "#D6CBB5",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4346,6 +4411,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4420,7 +4486,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4439,6 +4506,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4513,7 +4581,8 @@
     },
     "appearance": {
       "color": "#2E8B57",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -4533,6 +4602,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4607,7 +4677,8 @@
     },
     "appearance": {
       "color": "#C8102E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -4627,6 +4698,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4701,7 +4773,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -4719,6 +4792,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4793,7 +4867,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -4812,6 +4887,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4886,7 +4962,8 @@
     },
     "appearance": {
       "color": "#C8102E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.4,
@@ -4902,6 +4979,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -4976,7 +5054,8 @@
     },
     "appearance": {
       "color": "#367193",
-      "catenary": true
+      "catenary": true,
+      "carModel": "bilevel"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -4993,6 +5072,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -5069,7 +5149,8 @@
     },
     "appearance": {
       "color": "#367193",
-      "catenary": true
+      "catenary": true,
+      "carModel": "bilevel"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -5086,6 +5167,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",
@@ -5162,7 +5244,8 @@
     },
     "appearance": {
       "color": "#367193",
-      "catenary": false
+      "catenary": false,
+      "carModel": "bilevel"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -5178,6 +5261,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",

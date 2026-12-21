@@ -41,6 +41,10 @@ export interface GradeCrossingTphLimit {
 export interface TrainTypeAppearance {
   /** Hex color for the train, e.g. "#FF0000" */
   color: string;
+  /** Game 1.8.7+: 3D car model; ignored by earlier versions. */
+  carModel?: 'subway' | 'emu' | 'bilevel' | 'innovia' | 'lrv' | 'streetcar';
+  /** Game 1.8.7+: car height in metres above the rail; ignored by earlier versions. */
+  carHeight?: number;
 }
 
 /** Performance and cost statistics for a train type. */

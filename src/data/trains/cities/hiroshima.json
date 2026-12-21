@@ -52,7 +52,8 @@
     },
     "appearance": {
       "color": "#43B02A",
-      "catenary": true
+      "catenary": true,
+      "carModel": "lrv"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -139,7 +140,8 @@
     },
     "appearance": {
       "color": "#F58220",
-      "catenary": true
+      "catenary": true,
+      "carModel": "streetcar"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -224,7 +226,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": true
+      "catenary": true,
+      "carModel": "streetcar"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -309,7 +312,8 @@
     },
     "appearance": {
       "color": "#43B02A",
-      "catenary": true
+      "catenary": true,
+      "carModel": "lrv"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -396,7 +400,8 @@
     },
     "appearance": {
       "color": "#43B02A",
-      "catenary": true
+      "catenary": true,
+      "carModel": "lrv"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -633,7 +638,8 @@
     },
     "appearance": {
       "color": "#005EB8",
-      "catenary": false
+      "catenary": false,
+      "carModel": "innovia"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -714,7 +720,8 @@
     },
     "appearance": {
       "color": "#C8102E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "subway"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 4.0,
@@ -731,6 +738,7 @@
     ],
     "compatibleTrackTypes": [
       "1067JP-95",
+      "1067JP-90",
       "1067JP-100",
       "1067JP-110",
       "1067JP-120",

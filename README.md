@@ -10,13 +10,18 @@ Initial builds should be done with a track option where applicable. Compatible t
 1067JP/1435TK tracks are dual gauge tracks that both 1067JP and 1435TK trains can run on, for building shared yards and corridors such as the Narita Airport and Hokuso route.
 
 <details>
-<summary>Track list (65)</summary>
+<summary>Track list (66)</summary>
 
 <table style="width: auto">
   <tr>
     <td><strong>Track</strong></td>
     <td><strong>Line</strong></td>
     <td><strong>Top Speed (km/h)</strong></td>
+  </tr>
+  <tr>
+    <td>1067JP-90</td>
+    <td>JR main lines</td>
+    <td>90</td>
   </tr>
   <tr>
     <td>1067JP-95</td>
@@ -376,7 +381,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 - Steep slopes: steep grades no longer slow trains below their top speed (game 1.8.6 and later; ignored by earlier versions)
 - Terminal hold limit: trains held at a terminus for headway regulation wait at most 90 s on top of their stop and turnaround time (game default 600 s)
 
-## Currently Available Trains (284)
+## Currently Available Trains (285)
 
 <details>
 <summary>National (52)</summary>
@@ -1749,7 +1754,7 @@ Besides adding trains and tracks, this mod changes the following game settings:
 </details>
 
 <details>
-<summary>Tokyo (114)</summary>
+<summary>Tokyo (115)</summary>
 
 <table style="width: auto">
   <tr>
@@ -2255,6 +2260,13 @@ Besides adding trains and tracks, this mod changes the following game settings:
     <td></td>
     <td>50</td>
     <td>324</td>
+  </tr>
+  <tr>
+    <td>TYO Kanazawa Seaside 2000</td>
+    <td>Yokohama Seaside Line 2000 series 5-car rubber-tyred automated guideway transit train for the Kanazawa Seaside Line in Yokohama. C4</td>
+    <td></td>
+    <td>60</td>
+    <td>415</td>
   </tr>
   <tr>
     <td>TYO Tobu N100 Spacia X 1067JP/MB/MH/MI/MF/MZ/ST/TB/TQ</td>

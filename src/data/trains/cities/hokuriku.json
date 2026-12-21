@@ -52,7 +52,8 @@
     },
     "appearance": {
       "color": "#C8102E",
-      "catenary": true
+      "catenary": true,
+      "carModel": "lrv"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
@@ -137,7 +138,8 @@
     },
     "appearance": {
       "color": "#7B6469",
-      "catenary": true
+      "catenary": true,
+      "carModel": "lrv"
     },
     "elevationMultipliers": {
       "DEEP_BORE": 2.8,
